@@ -1,0 +1,1 @@
+This powershell script makes a Microsoft Defender rule to bypass safe link rewrites for Huntress phishing simulation emails. Make sure to change the values for the admin account and all the domains you want the rule assigned to.
